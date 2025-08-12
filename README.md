@@ -24,5 +24,8 @@ Além das funcionalidades originais, **adicionei uma opção para excluir um nom
 3. Caso queira remover um nome, clique no **Nome** que deseja excluir, e aperte em **excluir**.
 4. Quando todos os nomes estiverem adicionados, clique em **Sortear Amigo** para ver o resultado.
 
+## Link da página : 
+https://marianafreitas13.github.io/Amigo-secreto/
+
 ---
 Feito com 💙 durante o programa **ONE - Oracle Next Education** em parceria com a **Alura**, com personalizações próprias para ampliar as funcionalidades do projeto.
